@@ -1,5 +1,5 @@
 # Descripción 
-Se implementa un sistema basado en microcontrolador y desarrollado con el compilador XC8, que nos permitirá reproducir 3 melodías en una bocina o audífonos.
+Se implementara un sistema basado en microcontrolador y desarrollado con el compilador XC8, que nos permitirá reproducir 3 melodías en una bocina o audífonos.
 
 # Objetivo 
 Hacer el uso de puertos, interrupciones y timers para el desarrollo de aplicaciones con una mayor complejidad, donde los tiempos son muy importantes.
@@ -15,7 +15,8 @@ Hacer el uso de puertos, interrupciones y timers para el desarrollo de aplicacio
 ![](https://github.com/andreamgr/Practica4/blob/main/audifonos.jpg)
 # Desarrollo 
 1. Buscamos las melodías que íbamos a mostrar y nos basamos en las frecuencias de la siguiente imagen.
-2. Declaramos las variables y creamos dos funciones la de tocar nota y silencio en las cuales configuramos el periodo de la nota y su duración.
+2. Declaramos las variables y creamos dos funciones la de tocar nota y silencio en las cuales configuramos el periodo de la nota y su duración.  
 3. En esta parte configuramos el Timer0.
-4. Aquí se muestran las tres melodías con su 
+4. Aquí se muestran las tres melodías con sus frecuencias correspondientes. Se tomo como valor base 500 de ahí dependiente de la nota incrementábamos o disminuíamos el valor.
+5. Por último programamos los botones por medio de condicionales para mostrar la melodía en cada uno, igualmente programamos los botones para generar una pausa si es que así lo desea el usuario. 
 
