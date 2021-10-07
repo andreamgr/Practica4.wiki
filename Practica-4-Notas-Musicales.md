@@ -18,5 +18,7 @@ Hacer el uso de puertos, interrupciones y timers para el desarrollo de aplicacio
 2. Declaramos las variables y creamos dos funciones la de tocar nota y silencio en las cuales configuramos el periodo de la nota y su duración.  
 3. En esta parte configuramos el Timer0.
 4. Aquí se muestran las tres melodías con sus frecuencias correspondientes. Se tomo como valor base 500 de ahí dependiente de la nota incrementábamos o disminuíamos el valor.
-5. Por último programamos los botones por medio de condicionales para mostrar la melodía en cada uno, igualmente programamos los botones para generar una pausa si es que así lo desea el usuario. 
+5. Programamos los botones por medio de condicionales para mostrar la melodía en cada uno, igualmente programamos los botones para generar una pausa si es que así lo desea el usuario. 
+6. Se implemento el código en Proteus para corroborar el resultado. 
+7. Por último conectamos todo en la Protoboard, junto con un transistor que tuvimos que agregar como extra para controlar el flujo de la corriente.
 
