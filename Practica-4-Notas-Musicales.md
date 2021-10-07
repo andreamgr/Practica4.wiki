@@ -14,3 +14,8 @@ Hacer el uso de puertos, interrupciones y timers para el desarrollo de aplicacio
 * Bocina
 ![](https://github.com/andreamgr/Practica4/blob/main/audifonos.jpg)
 # Desarrollo 
+1. Buscamos las melodías que íbamos a mostrar y nos basamos en las frecuencias de la siguiente imagen.
+2. Declaramos las variables y creamos dos funciones la de tocar nota y silencio en las cuales configuramos el periodo de la nota y su duración.
+3. En esta parte configuramos el Timer0.
+4. Aquí se muestran las tres melodías con su 
+
