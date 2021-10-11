@@ -29,8 +29,11 @@ Hacer el uso de puertos, interrupciones y timers para el desarrollo de aplicacio
 7. Por último conectamos todo en la Protoboard, junto con un transistor que tuvimos que agregar como extra para controlar el flujo de la corriente.
 # Preguntas & Resultados
 1.  ¿Cómo se define la frecuencia base que genera el timer?
+Se eligió la nota musical con frecuencia mas baja a utilizar puesto que tiene el periodo mas alto que manejará el timer, este actuará como un limite del periodo del timer, posteriormente TMR0, variará de acuerdo al periodo que definamos de la nota, sin embargo, estos deben ser menores al periodo base.
 2.  ¿Cuántos timer hicieron falta para una buena reproducción de la melodía?
+A pesar de que se utilizó el timer en 8 bits, la melodia funcionó de una manera adecuada, sin embargo para una reproducción de varias notas al mismo tiempo son proporcionales la cantidad de timers al numero de notas a emitir a la vez.
 3.  Menciona algún otro problema presentado y la forma de solucionarlo
+El problema que nos encontramos fue a la hora de la salida pues la corriente del microcontrolador no tenia la suficiente para poder hacer sonar los audífonos por ello utilizamos un transistor 2n2222a como amplificador a los audífonos lo cual aumentó el volumen de una manera significativa. 
 # Video Final
 En el siguiente video se muestra la demostración de forma física.
 **https://youtu.be/KObDs026Zdw**
