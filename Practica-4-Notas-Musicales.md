@@ -25,7 +25,7 @@ Hacer el uso de puertos, interrupciones y timers para el desarrollo de aplicacio
 5. Programamos los botones por medio de condicionales para mostrar la melodía en cada uno, igualmente programamos los botones para generar una pausa si es que así lo desea el usuario. 
 ![](https://github.com/andreamgr/Practica4/blob/main/5.jpeg)
 6. Se implemento el código en Proteus para corroborar el resultado. 
-![](https://github.com/andreamgr/Practica4/blob/main/6.jpeg)
+![](https://github.com/andreamgr/Practica4/blob/main/WhatsApp%20Image%202021-10-11%20at%2011.43.06.jpeg)
 7. Por último conectamos todo en la Protoboard, junto con un transistor que tuvimos que agregar como extra para controlar el flujo de la corriente.
 # Preguntas & Resultados
 1.  ¿Cómo se define la frecuencia base que genera el timer?
